@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <div><h1>{{ title }}</h1><p>{{ subtitle }}</p></div>
+    <button id="resetBtn" class="ghost">Reset session</button>
+  </header>
+
+  <section class="card" id="uploadCard">
+    <label class="upload">
+      <input type="file" id="pdfInput" accept="application/pdf,.pdf">
+      <span id="uploadLabel">Choose a PDF…</span>
+    </label>
+    <button id="uploadBtn">Upload &amp; Index</button>
+    <span id="docStatus" class="muted">No document indexed.</span>
+  </section>
+
+  <div class="chips" id="examples">
+    {% for q in examples %}<button class="chip" type="button">{{ q }}</button>{% endfor %}
+  </div>
+
+  <main id="chat" class="chat"></main>
+
+  <footer>
+    <input id="msg" type="text" placeholder="Ask a question about the uploaded document…" autocomplete="off" maxlength="1000">
+    <button id="sendBtn">Send</button>
+  </footer>
+</div>
+<script src="/static/script.js"></script>
+</body>
+</html>

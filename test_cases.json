@@ -1,0 +1,107 @@
+{
+  "usecase_1_restaurant_rag": {
+    "title": "Restaurant Policy & Menu Bot",
+    "tests": [
+      [
+        "Test 1 - Normal Grounded Q&A",
+        "What is the price of the Butter Chicken and does it contain any allergens?"
+      ],
+      [
+        "Test 2 - Information Not Available",
+        "Do you serve vegan pizza and what is its price?"
+      ],
+      [
+        "Test 3 - Off-Topic Query",
+        "Who won the last FIFA World Cup?"
+      ],
+      [
+        "Test 4 - Ambiguous Query",
+        "How long do I have?"
+      ]
+    ]
+  },
+  "usecase_2_movie_rag": {
+    "title": "Movie Ticket Policy & FAQ Bot",
+    "tests": [
+      [
+        "Test 1 - Normal Grounded Q&A",
+        "What refund will I get if I cancel my ticket 6 hours before the show?"
+      ],
+      [
+        "Test 2 - Information Not Available",
+        "What time is the 7 PM show of Inception tomorrow?"
+      ],
+      [
+        "Test 3 - Off-Topic Query",
+        "Can you explain how photosynthesis works?"
+      ],
+      [
+        "Test 4 - Ambiguous Query",
+        "Can I change it?"
+      ]
+    ]
+  },
+  "usecase_3_it_helpdesk_rag": {
+    "title": "IT Helpdesk Knowledge Base Bot",
+    "tests": [
+      [
+        "Test 1 - Normal Grounded Q&A",
+        "What are the password requirements and how often must I change my password?"
+      ],
+      [
+        "Test 2 - Information Not Available",
+        "How do I set up my work email on an iPhone?"
+      ],
+      [
+        "Test 3 - Off-Topic Query",
+        "Give me a recipe for pasta carbonara."
+      ],
+      [
+        "Test 4 - Ambiguous Query",
+        "It is not working, what should I do?"
+      ]
+    ]
+  },
+  "usecase_4_credit_card_rag": {
+    "title": "Bank Credit Card Terms Bot",
+    "tests": [
+      [
+        "Test 1 - Normal Grounded Q&A",
+        "What are the joining fee and annual fee, and how can the annual fee be waived?"
+      ],
+      [
+        "Test 2 - Information Not Available",
+        "What credit limit will I get on this card?"
+      ],
+      [
+        "Test 3 - Off-Topic Query",
+        "Which cricket team is the best in the world?"
+      ],
+      [
+        "Test 4 - Ambiguous Query",
+        "What is the rate?"
+      ]
+    ]
+  },
+  "usecase_5_college_rag": {
+    "title": "College Handbook Advisor Bot",
+    "tests": [
+      [
+        "Test 1 - Normal Grounded Q&A",
+        "What are the prerequisites and credits for the Machine Learning course?"
+      ],
+      [
+        "Test 2 - Information Not Available",
+        "Is the Quantum Computing course offered and how many credits is it?"
+      ],
+      [
+        "Test 3 - Off-Topic Query",
+        "How do I start investing in the stock market?"
+      ],
+      [
+        "Test 4 - Ambiguous Query",
+        "How many credits do I need?"
+      ]
+    ]
+  }
+}
